@@ -1,0 +1,30 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ListaEnlazadaDoble
+{
+    internal class Carro
+    {
+        public String marca { get; set; }
+        public int puertas { get; set; }
+
+        public double ccmotor { get; set; }
+
+        public Carro(string marca, int puertas, double ccmotor)
+        {
+            this.marca = marca;
+            this.puertas = puertas;
+            this.ccmotor = ccmotor;
+        }
+
+        public Carro() { }
+
+        public override string ToString()
+        {
+            return $"marca: {marca}, puertas {puertas}, motor {ccmotor}";
+        }
+    }
+}
